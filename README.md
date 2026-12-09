@@ -20,9 +20,9 @@ Starter BuggyProgram with JUnit tests (Task1Test, Task2Test, Task3Test).
 - **Fix:** Changed the loop condition to `i < values.length` and initialized `sum` to 0.
 
 ## Commit 4: Task 3 (sumRange)
-- **Failing tests:**
-- **Bug(s) found:**
-- **Fix:**
+- **Failing tests:** reversedBounds
+- **Bug(s) found:** When `start` was greater than `end`, the loop condition `i <= end` was false immediately, so the loop never ran and the method returned 0 instead of the sum of the range.
+- **Fix:** Used `Math.min` and `Math.max` to find the lower and upper bounds, then looped from the lower bound to the upper bound (inclusive), so the range is summed correctly in either order.
 
 ## Overall Reflection
 1. How did the JUnit tests help you find the bugs?

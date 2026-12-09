@@ -30,7 +30,10 @@ public class BuggyProgram {
     public static int sumRange(int start, int end) {
         int sum = 0;
 
-        for (int i = start; i <= end; i++) {
+        int low = Math.min(start, end);
+        int high = Math.max(start, end);
+
+        for (int i = low; i <= high; i++) {
             sum += i;
         }
 
