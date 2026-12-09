@@ -15,9 +15,9 @@ Starter BuggyProgram with JUnit tests (Task1Test, Task2Test, Task3Test).
 - **Fix:** Swapped the two return values and changed the conditions to `score >= 90` and `score >= 80`.
 
 ## Commit 3: Task 2 (sumEvenNumbers)
-- **Failing tests:**
-- **Bug(s) found:**
-- **Fix:**
+- **Failing tests:** mixedValues, noEvenNumbers, emptyArray, negativeEvens (all threw ArrayIndexOutOfBoundsException)
+- **Bug(s) found:** The loop condition `i <= values.length` ran one step past the last index, causing ArrayIndexOutOfBoundsException. Once that was fixed, every result was still 1 too high because `sum` started at 1 instead of 0.
+- **Fix:** Changed the loop condition to `i < values.length` and initialized `sum` to 0.
 
 ## Commit 4: Task 3 (sumRange)
 - **Failing tests:**
