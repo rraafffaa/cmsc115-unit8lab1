@@ -1,18 +1,18 @@
 # CMSC 115 – Unit 8 Lab 1: GitHub and JUnit
 
 ## Student Name
-
+Rafeal Girma
 
 ## GitHub Repository URL
-
+https://github.com/rraafffaa/cmsc115-unit8lab1
 
 ## Commit 1: Initial commit
 Starter BuggyProgram with JUnit tests (Task1Test, Task2Test, Task3Test).
 
 ## Commit 2: Task 1 (getGrade)
-- **Failing tests:**
-- **Bug(s) found:**
-- **Fix:**
+- **Failing tests:** highScoreExceeds, middleScoreMeets, eightyIsMeets
+- **Bug(s) found:** The "Exceeds" and "Meets" labels were swapped, so high scores returned "Meets" and middle scores returned "Exceeds". The boundaries also used `>` instead of `>=`, so a score of exactly 80 fell into "Does Not Meet" (and exactly 90 fell into the wrong category).
+- **Fix:** Swapped the two return values and changed the conditions to `score >= 90` and `score >= 80`.
 
 ## Commit 3: Task 2 (sumEvenNumbers)
 - **Failing tests:**
